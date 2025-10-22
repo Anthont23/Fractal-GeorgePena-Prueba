@@ -1,0 +1,12 @@
+# Node
+node_modules
+npm-debug.log
+.env
+
+# Build
+build
+dist
+
+# System files
+.DS_Store
+Thumbs.db
